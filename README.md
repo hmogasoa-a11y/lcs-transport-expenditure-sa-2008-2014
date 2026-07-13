@@ -1,5 +1,3 @@
-<img width="1950" height="1050" alt="Figure2_StackedBar_2014" src="https://github.com/user-attachments/assets/f4303f27-739f-4a9c-a9ea-eff1ee6ac260" />
-
 # Transport Expenditure in South Africa: Analysis of LCS 2008 & 2014
 
 Author: Gomolemo Bokang Mogasoa  
