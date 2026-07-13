@@ -20,3 +20,67 @@ Using nationally representative household survey data, this analysis quantifies 
 
 ## Repository Structure
 
+├── LICENSE
+├── README.md
+│   └── Transport Expenditure in South Africa: Analysis of LCS 2008 & 2014.pdf
+├── r/
+│   └── Transport 2014-15.R
+└── charts/
+    ├── Figure1_Transport_Burden_Decile.png
+    └── Figure2_StackedBar_2014.png
+
+    
+---
+
+## Methodology
+
+**Data Source**: LCS 2008-2009 `LCS 2008-2009 Total LCS_v1.dta` and LCS 2014-2015 `lcs-2014-2015-total-v1.dta`
+
+**Key Variables**:
+- `valueannualized_adj` 2014, `Valueadjusted` 2008: Total annualized household expenditure
+- `MainGroup == 7`: Transport 
+- `COICOP` codes: 71=Vehicles, 72=Operation, 73=Services
+
+**Method**: Expenditure shares calculated as `100 * Transport Expenditure / Total Expenditure`.  
+This aggregate share method is preferred to avoid bias from small household denominators.
+
+**Inequality**: Households grouped into expenditure deciles using `expenditure_decile` 2014 and `expedicile` 2008.
+
+Packages used: `haven`, `dplyr`, `ggplot2`, `tidyr`
+
+---
+
+## Results
+
+### Table 1: Aggregate Transport Expenditure Share
+
+| Division | Description | 2008 Share (%) | 2014 Share (%) | Change (pp) |
+| --- | --- | --- | --- | --- |
+| Total | Transport | 4.16 | 5.34 | 1.18 |
+| 71 | Vehicles | 1.80 | 2.20 | 0.40 |
+| 72 | Operation | 1.45 | 1.84 | 0.39 |
+| 73 | Services | 0.91 | 1.30 | 0.39 |
+
+### Table 2: Transport Share by Income Decile
+
+| Decile | 2008 Share (%) | 2014 Share (%) | Change (pp) |
+| --- | --- | --- | --- |
+| 1 - Poorest | 2.69 | 3.39 | 0.71 |
+| 5 | 2.93 | 3.84 | 0.91 |
+| 10 - Richest | 5.29 | 6.82 | 1.53 |
+
+### Figures
+![Figure 1: Transport Expenditure Share by Income Decile](charts/Figure1_Transport_Burden_Decile.png)
+*Transport expenditure as % of total household expenditure. 2008 vs 2014*
+
+![Figure 2: 2014 Transport Burden by Composition](charts/Figure2_StackedBar_2014.png)
+*Decomposition by COICOP Division. Services are regressive, Vehicles/Operation are luxury*
+
+---
+
+## How to Reproduce
+
+### R
+```r
+install.packages(c("haven", "dplyr", "ggplot2", "tidyr"))
+source("r/Transport 2014-15.R")
