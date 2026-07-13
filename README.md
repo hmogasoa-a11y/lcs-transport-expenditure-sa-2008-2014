@@ -1,3 +1,5 @@
+<img width="1950" height="1050" alt="Figure2_StackedBar_2014" src="https://github.com/user-attachments/assets/f4303f27-739f-4a9c-a9ea-eff1ee6ac260" />
+
 # Transport Expenditure in South Africa: Analysis of LCS 2008 & 2014
 
 Author: Gomolemo Bokang Mogasoa  
@@ -70,10 +72,11 @@ Packages used: `haven`, `dplyr`, `ggplot2`, `tidyr`
 | 10 - Richest | 5.29 | 6.82 | 1.53 |
 
 ### Figures
-![Figure 1: Transport Expenditure Share by Income Decile](charts/Figure1_Transport_Burden_Decile.png)
+<img width="2400" height="1500" alt="Figure1_Transport_Burden_Decile" src="https://github.com/user-attachments/assets/b65202a6-a528-46fc-a728-1c0984406ac7" />
+
 *Transport expenditure as % of total household expenditure. 2008 vs 2014*
 
-![Figure 2: 2014 Transport Burden by Composition](charts/Figure2_StackedBar_2014.png)
+<img width="1950" height="1050" alt="Figure2_StackedBar_2014" src="https://github.com/user-attachments/assets/f4303f27-739f-4a9c-a9ea-eff1ee6ac260" />
 *Decomposition by COICOP Division. Services are regressive, Vehicles/Operation are luxury*
 
 ---
