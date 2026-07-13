@@ -85,3 +85,6 @@ Packages used: `haven`, `dplyr`, `ggplot2`, `tidyr`
 ```r
 install.packages(c("haven", "dplyr", "ggplot2", "tidyr"))
 source("r/Transport 2014-15.R")
+
+
+Note: Raw LCS data files are not included due to licensing. Download from DataFirst UCT: https://www.datafirst.uct.ac.za
